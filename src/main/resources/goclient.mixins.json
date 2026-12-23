@@ -1,0 +1,3 @@
+{"required":true,"package":"go.client.mixin","compatibilityLevel":"JAVA_21",
+"client":["GameRendererMixin","OverlayMixin","ScreenMixin","SplashMixin","OutlineMixin","LabelMixin","PackMixin","ClientAccessor","CameraAccessor"],
+"injectors":{"defaultRequire":1}}
